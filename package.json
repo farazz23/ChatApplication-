@@ -3,10 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
-  
   "scripts": {
     "server": "nodemon server/server.js",
-    "dev" : "nodemom server/server/js"
+    "dev": "node init && nodemom server/server/js"
   },
   "type": "module",
   "keywords": [],
